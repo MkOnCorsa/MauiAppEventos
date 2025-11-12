@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppEventos.Views.ResumoEventoPage"
+             Title="Resumo do Evento"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Frame BackgroundColor="#4D0014"
+                   CornerRadius="20"
+                   HasShadow="True"
+                   Padding="25">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="Resumo do Evento"
+                           FontAttributes="Bold"
+                           FontSize="26"
+                           HorizontalOptions="Center"
+                           TextColor="Gold"/>
+
+                    <Label x:Name="lblResumo"
+                           FontSize="18"
+                           TextColor="Gold"
+                           LineBreakMode="WordWrap"/>
+
+                    <Button Text="Voltar"
+                            Clicked="OnVoltarClicked"
+                            BackgroundColor="#4caf50"
+                            TextColor="DarkGreen"
+                            CornerRadius="12"
+                            HeightRequest="45"/>
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

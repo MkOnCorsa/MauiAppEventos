@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppEventos.Views.CadastroEventoPage"
+             Title="Cadastro de Evento"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Frame BackgroundColor="#4D0014"
+                   CornerRadius="20"
+                   HasShadow="True"
+                   Padding="25">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Cadastro de Evento"
+                           FontAttributes="Bold"
+                           FontSize="26"
+                           HorizontalOptions="Center"
+                           TextColor="Gold"/>
+
+                    <Entry x:Name="nomeEntry"
+                           Placeholder="Nome do evento"
+                           PlaceholderColor="DarkGoldenrod"
+                           TextColor="Gold"/>
+
+                    <Label Text="Data de início:" TextColor="Gold"/>
+                    <DatePicker x:Name="dataInicioPicker" Format="dd/mm/yyyy" />
+
+                    <Label Text="Data de término:" TextColor="Gold"/>
+                    <DatePicker x:Name="dataTerminoPicker" Format="dd/mm/yyyy" />
+
+                    <Entry x:Name="participantesEntry"
+                           Placeholder="Número de participantes"
+                           Keyboard="Numeric"
+                           PlaceholderColor="DarkGoldenrod"
+                           TextColor="Gold"/>
+
+                    <Entry x:Name="localEntry"
+                           Placeholder="Local do evento"
+                           PlaceholderColor="DarkGoldenrod"
+                           TextColor="Gold"/>
+
+                    <Entry x:Name="custoEntry"
+                           Placeholder="Custo por participante (R$)"
+                           Keyboard="Numeric"
+                           PlaceholderColor="DarkGoldenrod"
+                           TextColor="Gold"/>
+
+                    <Button Text="Confirmar Cadastro"
+                            Clicked="OnConfirmarClicked"
+                            BackgroundColor="#4caf50"
+                            TextColor="DarkGreen"
+                            CornerRadius="12"
+                            FontAttributes="Bold"
+                            HeightRequest="50"/>
+
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
